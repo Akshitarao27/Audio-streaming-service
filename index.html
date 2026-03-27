@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <title>Spotify - Web Player: Music for everyone</title>
+</head>
+<body>
+    <audio id="audioPlayer"></audio>
+    <div class="main">
+        <div class="sidebar">
+            <div class="nav">
+                <div class="nav-option" style="opacity: 1;">
+                <i class="fa-solid fa-house"></i> 
+                <a href="#">Home</a>
+            </div>
+            <div class="nav-option">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <a href="#">Search</a>
+            </div>
+            </div>
+            <div class="lib">
+                <div class="options">
+                    <div class="lib-option nav-option" >
+                       <img  src="library_icon.png"/>
+                        <a href="#">Your Library</a>
+                    </div>
+                    <div class="icons">
+                        <i class="fa-solid fa-plus"></i>
+                        <i class="fa-solid fa-arrow-right-long"></i>
+                    </div>
+                </div>
+                <div class="lib-box">
+                    <div class="box">
+                    <p class="box-p1">Create your first playlist</p>
+                    <p class="box-p2">It's easy, we'll help you</p>
+                    <button class="badge">Create playlist</button>
+                </div>
+                <div class="box">
+                    <p class="box-p1">Let's find some podcasts to follow</p>
+                    <p class="box-p2">We'll keep you updated on new episodes</p>
+                    <button class="badge">Browse podcasts</button>
+                </div>
+                </div>
+            </div>
+        </div>
+        <div class="main-content">
+            <div class="sticky-nav">
+                <div class="sticky-nav-icons">
+                <img src="backward_icon.png"/>
+                <img class="hide" src="forward_icon.png"/>
+            </div>
+            <div class="sticky-nav-options">
+                <button class="badge nav-item hide">Explore Premium</button>
+                <button class="badge nav-item dark-badge"><i class="fa-regular fa-circle-down" style="margin-right:5px ;"></i>Install App</button>
+                <i class="fa-regular fa-user"></i>
+            </div>
+            </div>
+            
+                <h2>Recently Played</h2>
+                <div class="cards-conatiner">
+                <div class="card"
+                data-song="songs/1.mp3" 
+                data-title="Banjaare-Bairan" 
+                data-artist="Sumit & Anuj">
+                    <img src="1.jpeg" class="card-img"/>
+                    <p class="card-title">Banjaare-Bairan</p>
+                    <p class="card-info">Brothers Sumit and Anuj</p>
+                </div>
+                </div>
+                <h2>Trending now near you</h2>
+                <div class="cards-conatiner">
+                <div class="card" 
+                data-song="songs/2.mp3" 
+                data-title="Husn" 
+                data-artist="Anuv Jain">
+                    <img src="2.jpeg" class="card-img"/>
+                    <p class="card-title">Husn</p>
+                    <p class="card-info">Anuv Jain</p>
+                </div>
+                <div class="card"
+                data-song="songs/3.mp3" 
+                data-title="Jo Tum Mere Ho" 
+                data-artist="Anuv Jain">
+                    <img src="3.jpeg" class="card-img"/>
+                    <p class="card-title">Jo Tum Mere Ho</p>
+                    <p class="card-info">Anuv Jain</p>
+                </div>
+                <div class="card"
+                data-song="songs/4.mp3" 
+                data-title="Run Down The City" 
+                data-artist="Reble">
+                    <img src="4.jpeg" class="card-img"/>
+                    <p class="card-title">Run Down The City</p>
+                    <p class="card-info">Reble, Asha Bhosle and R.D. Burman.</p>
+                </div>
+                <div class="card"
+                data-song="songs/5.mp3" 
+                data-title="Winning Speech" 
+                data-artist="Karan Aujla">
+                    <img src="5.jpeg" class="card-img"/>
+                    <p class="card-title">Winning Speech</p>
+                    <p class="card-info">Karan Aujla</p>
+                </div>
+                <div class="card"
+                data-song="songs/6.mp3" 
+                data-title="Dhurandhar" 
+                data-artist="Hanumankind">
+                    <img src="6.jpeg" class="card-img"/>
+                    <p class="card-title">Dhurandhar-Title Track</p>
+                    <p class="card-info">Shashwat Sachdev, Hanumankind and Jasmine Sandlas</p>
+                </div>
+            
+            </div>
+            <h2>Featured Charts</h2>
+                <div class="cards-conatiner">
+                    <div class="card"
+                    data-song="songs/7.mp3" 
+                data-title="52 Gaj Ka Daman" 
+                data-artist="Renuka Panwar">
+                        <img src="card5img.jpeg" class="card-img"/>
+                        <p class="card-title">Top Songs Global</p>
+                        <p class="card-info">your weekly update of the most played...</p>
+                    </div>
+                    <div class="card"
+                    data-song="songs/8.mp3" 
+                data-title="Ghani Bawri" 
+                data-artist="Jyoti Nooran">
+                        <img src="card6img.jpeg" class="card-img"/>
+                        <p class="card-title">Top Songs India</p>
+                        <p class="card-info">your weekly update of the most played...</p>
+                    </div>
+                    <div class="card"
+                    data-song="songs/9.mp3" 
+                data-title="O Maayi Ri" 
+                data-artist="Shreya Ghoshal">
+                        <img src="card1img.jpeg" class="card-img"/>
+                        <p class="card-title">Top 50 - Global</p>
+                        <p class="card-info">Your daily updates of the most played...</p>
+                    </div>
+                </div>
+               <div class="footer">
+                <div class="line"></div>
+               </div>
+                
+        </div>
+        <div class="music-player">
+            <div class="album">
+                <div class="song">
+                    <img src="2.jpeg" id="albumImg"/>
+                </div>
+                <div class="name">
+                    <p class="title" id="songTitle">Select Song</p> 
+                    <p class="singer" id="songArtist">---</p>
+                </div>
+                <div class="icons-music-player">
+                    <i class="fa-regular fa-heart" id="likeBtn"></i>
+                    <i class="fa-solid fa-window-restore"></i>
+
+                </div>
+            </div>
+            <div class="player">
+              <div class="player-controls" >
+              
+                <i class="fa-solid fa-shuffle player-control-icon"></i>
+
+<i class="fa-solid fa-backward-step player-control-icon" id="prevBtn"></i>
+
+<i class="fa-solid fa-play player-control-icon" id="playBtn"></i>
+
+<i class="fa-solid fa-forward-step player-control-icon" id="nextBtn"></i>
+
+<i class="fa-solid fa-repeat player-control-icon"></i>
+                
+              </div>
+              <div class="playback-bar">
+                <span class="curr-time" id="currentTime">00:00</span> 
+<input type="range" min="0" max="100" value="0" class="progress-bar" id="progressBar"> <!-- 🔶 -->
+<span class="tot-time" id="totalTime">00:00</span> 
+            </div>
+            </div>
+            <div class="controls">
+                <div class="icons-control">
+                <i class="fa-solid fa-play"></i>
+                <i class="fa-solid fa-microphone"></i>
+                <i class="fa-solid fa-list"></i>
+                <i class="fa-solid fa-computer"></i>
+                
+            </div>
+            <div class="volume-control">
+                <i class="fa-solid fa-volume-high"></i>
+                <input type="range" class="volume" id="volume" min="0" max="1" step="0.01" value="1">
+            </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script> 
+</body>
+</html>
